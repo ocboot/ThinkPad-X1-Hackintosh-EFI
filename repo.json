@@ -1,0 +1,120 @@
+{
+  "repo": "ThinkPad-X1-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ThinkPad X1",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ThinkPad X1 (14 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "thinkpad",
+    "x1"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Carbon 2nd",
+      "slug": "thinkpad-x1-carbon-2nd-efi",
+      "title_en": "ThinkPad X1 Carbon 2nd",
+      "folder": "ThinkPad-X1-Carbon-2nd",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Carbon 3rd",
+      "slug": "thinkpad-x1-carbon-3rd-efi",
+      "title_en": "ThinkPad X1 Carbon 3rd",
+      "folder": "ThinkPad-X1-Carbon-3rd",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Carbon 4th",
+      "slug": "thinkpad-x1-carbon-4th-efi",
+      "title_en": "ThinkPad X1 Carbon 4th",
+      "folder": "ThinkPad-X1-Carbon-4th",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Carbon 5th",
+      "slug": "thinkpad-x1-carbon-5th-efi",
+      "title_en": "ThinkPad X1 Carbon 5th",
+      "folder": "ThinkPad-X1-Carbon-5th",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Carbon 6th",
+      "slug": "thinkpad-x1-carbon-6th-efi",
+      "title_en": "ThinkPad X1 Carbon 6th",
+      "folder": "ThinkPad-X1-Carbon-6th",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Carbon 7th",
+      "slug": "thinkpad-x1-carbon-7th-efi",
+      "title_en": "ThinkPad X1 Carbon 7th",
+      "folder": "ThinkPad-X1-Carbon-7th",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Carbon Gen 8",
+      "slug": "thinkpad-x1-carbon-gen-8-efi",
+      "title_en": "ThinkPad X1 Carbon Gen 8",
+      "folder": "ThinkPad-X1-Carbon-Gen-8",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Tablet Gen2",
+      "slug": "thinkpad-x1-tablet-gen2-efi",
+      "title_en": "ThinkPad X1 Tablet Gen2",
+      "folder": "ThinkPad-X1-Tablet-Gen2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Tablet Gen3",
+      "slug": "thinkpad-x1-tablet-gen3-efi",
+      "title_en": "ThinkPad X1 Tablet Gen3",
+      "folder": "ThinkPad-X1-Tablet-Gen3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Yoga 1st",
+      "slug": "thinkpad-x1-yoga-1st-efi",
+      "title_en": "ThinkPad X1 Yoga 1st",
+      "folder": "ThinkPad-X1-Yoga-1st",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Yoga 2nd",
+      "slug": "thinkpad-x1-yoga-2nd-efi",
+      "title_en": "ThinkPad X1 Yoga 2nd",
+      "folder": "ThinkPad-X1-Yoga-2nd",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Yoga 3rd",
+      "slug": "thinkpad-x1-yoga-3rd-efi",
+      "title_en": "ThinkPad X1 Yoga 3rd",
+      "folder": "ThinkPad-X1-Yoga-3rd",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Yoga 4th",
+      "slug": "thinkpad-x1-yoga-4th-efi",
+      "title_en": "ThinkPad X1 Yoga 4th",
+      "folder": "ThinkPad-X1-Yoga-4th",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X1/X1 Yoga Gen 5",
+      "slug": "thinkpad-x1-yoga-gen-5-efi",
+      "title_en": "ThinkPad X1 Yoga Gen 5",
+      "folder": "ThinkPad-X1-Yoga-Gen-5",
+      "version": "1.0.8"
+    }
+  ]
+}

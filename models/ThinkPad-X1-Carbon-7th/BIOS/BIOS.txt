@@ -1,0 +1,10 @@
+BIOS:
+
+Security Chip DISABLED
+  Fingerprint 	Predesktop Authentication DISABLED
+  Wireless WAN DISABLED (since my model does not came with WWAN and also not supported)
+  Fingerprint Reader DISABLED
+  Secure Boot DISABLED
+  Intel SGX Control DISABLED
+  UEFI/Legacy Boot UEFI Only
+  CSM Support No

@@ -17,20 +17,20 @@
 
 ## Supported Models
 
-- **ThinkPad X1 Carbon 2nd** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-2nd-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-2nd-efi/)
-- **ThinkPad X1 Carbon 3rd** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-3rd-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-3rd-efi/)
-- **ThinkPad X1 Carbon 4th** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-4th-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-4th-efi/)
-- **ThinkPad X1 Carbon 5th** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-5th-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-5th-efi/)
-- **ThinkPad X1 Carbon 6th** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-6th-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-6th-efi/)
-- **ThinkPad X1 Carbon 7th** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-7th-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-7th-efi/)
-- **ThinkPad X1 Carbon Gen 8** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-Gen-8-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-gen-8-efi/)
-- **ThinkPad X1 Tablet Gen2** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Tablet-Gen2-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-tablet-gen2-efi/)
-- **ThinkPad X1 Tablet Gen3** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Tablet-Gen3-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-tablet-gen3-efi/)
-- **ThinkPad X1 Yoga 1st** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Yoga-1st-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-yoga-1st-efi/)
-- **ThinkPad X1 Yoga 2nd** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Yoga-2nd-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-yoga-2nd-efi/)
-- **ThinkPad X1 Yoga 3rd** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Yoga-3rd-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-yoga-3rd-efi/)
-- **ThinkPad X1 Yoga 4th** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Yoga-4th-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-yoga-4th-efi/)
-- **ThinkPad X1 Yoga Gen 5** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Yoga-Gen-5-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-yoga-gen-5-efi/)
+- **ThinkPad X1 Carbon 2nd** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-2nd-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-2nd-hackintosh-efi/)
+- **ThinkPad X1 Carbon 3rd** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-3rd-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-3rd-hackintosh-efi/)
+- **ThinkPad X1 Carbon 4th** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-4th-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-4th-hackintosh-efi/)
+- **ThinkPad X1 Carbon 5th** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-5th-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-5th-hackintosh-efi/)
+- **ThinkPad X1 Carbon 6th** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-6th-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-6th-hackintosh-efi/)
+- **ThinkPad X1 Carbon 7th** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-7th-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-7th-hackintosh-efi/)
+- **ThinkPad X1 Carbon Gen 8** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Carbon-Gen-8-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-carbon-gen-8-hackintosh-efi/)
+- **ThinkPad X1 Tablet Gen2** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Tablet-Gen2-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-tablet-gen2-hackintosh-efi/)
+- **ThinkPad X1 Tablet Gen3** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Tablet-Gen3-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-tablet-gen3-hackintosh-efi/)
+- **ThinkPad X1 Yoga 1st** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Yoga-1st-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-yoga-1st-hackintosh-efi/)
+- **ThinkPad X1 Yoga 2nd** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Yoga-2nd-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-yoga-2nd-hackintosh-efi/)
+- **ThinkPad X1 Yoga 3rd** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Yoga-3rd-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-yoga-3rd-hackintosh-efi/)
+- **ThinkPad X1 Yoga 4th** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Yoga-4th-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-yoga-4th-hackintosh-efi/)
+- **ThinkPad X1 Yoga Gen 5** — [EFI Download](https://github.com/ocboot/ThinkPad-X1-Hackintosh-EFI/releases/download/latest/ThinkPad-X1-Yoga-Gen-5-EFI.7z) · [Details](https://ocboot.com/thinkpad-x1-yoga-gen-5-hackintosh-efi/)
 
 ## Installation Guide
 
